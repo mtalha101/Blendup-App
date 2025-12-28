@@ -1,0 +1,9 @@
+flutter_native_splash:
+  color: "#1C4E3A"
+  image: assets/splash_screen_logo.png
+  android_12:
+    image: assets/splash_screen_logo.png
+    color: "#1C4E3A"
+  web: false
+  android_gravity: center
+  ios_content_mode: center
